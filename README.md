@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 \# AI Phishing Detection Platform
 
 
@@ -124,3 +125,6 @@ python -m pytest -v
 
 Keep API keys and JWT secrets in environment variables. Never commit `.env` files or database files containing user data.
 
+=======
+# ai-phishing-detection
+>>>>>>> origin/main
